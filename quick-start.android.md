@@ -11,7 +11,9 @@
 ## Добавление сервера
 
 1. Откройте **AmneziaGeo** и нажмите на шестерёнку в левом верхнем углу.
+
    <img src="assets/quick-start.android/home-settings.jpg" alt="Шестерёнка в левом верхнем углу главного экрана AmneziaGeo" width="360">
+   
 2. Нажмите **Конфигурации**. Это первый пункт в настройках.
 
    <img src="assets/quick-start.android/settings-configurations.jpg" alt="Пункт «Конфигурации» вверху меню настроек" width="360">

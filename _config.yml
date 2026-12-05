@@ -1,0 +1,7 @@
+theme: jekyll-theme-cayman
+title: AmneziaGeo
+description: Инструкции по настройке VPN
+lang: ru
+
+titles_from_headings:
+  strip_title: true

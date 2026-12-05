@@ -1,3 +1,10 @@
+---
+layout: default
+title: Android
+permalink: /
+redirect_from: /quick-start.android.html
+---
+
 # Настройка AmneziaGeo на Android
 
 ## Установка

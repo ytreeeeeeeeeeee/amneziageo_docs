@@ -1,7 +1,14 @@
-theme: jekyll-theme-cayman
+remote_theme: just-the-docs/just-the-docs@v0.12.0
 title: AmneziaGeo
 description: Инструкции по настройке VPN
 lang: ru
+url: https://ytreeeeeeeeeeee.github.io
 
-titles_from_headings:
-  strip_title: true
+exclude:
+  - README.md
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-redirect-from
+  - jekyll-seo-tag

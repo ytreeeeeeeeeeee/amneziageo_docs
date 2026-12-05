@@ -7,6 +7,11 @@ url: https://ytreeeeeeeeeeee.github.io
 exclude:
   - README.md
 
+callouts:
+  warning:
+    title: Внимание
+    color: yellow
+
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache

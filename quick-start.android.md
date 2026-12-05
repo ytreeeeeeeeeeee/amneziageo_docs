@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Android
+title: Настройка
+parent: Android
 permalink: /
 redirect_from: /quick-start.android.html
 ---

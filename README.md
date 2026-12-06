@@ -1,5 +1,5 @@
 # AmneziaGeo
 
-- [Настройка AmneziaGeo на Android](quick-start.android.md)
-  - [Маршрутизация на Android](routing.android.md)
-- [Настройка AmneziaGeo на Windows](quick-start.windows.md)
+- [Настройка AmneziaGeo на Android](android/quick-start.md)
+  - [Маршрутизация на Android](android/routing.md)
+- [Настройка AmneziaGeo на Windows](windows/quick-start.md)

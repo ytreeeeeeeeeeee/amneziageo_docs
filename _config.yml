@@ -11,6 +11,9 @@ callouts:
   warning:
     title: Внимание
     color: yellow
+  attention:
+    title: Обратите внимание
+    color: red
 
 plugins:
   - jekyll-remote-theme

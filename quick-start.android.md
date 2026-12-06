@@ -2,6 +2,7 @@
 layout: default
 title: Настройка
 parent: Android
+nav_order: 1
 permalink: /
 redirect_from: /quick-start.android.html
 ---
@@ -56,6 +57,8 @@ redirect_from: /quick-start.android.html
    <img src="assets/quick-start.android/vpn-connected.jpg" alt="Под синей круглой кнопкой появилась надпись «Подключено»" width="360">
 
 Чтобы отключить VPN, снова нажмите большую круглую кнопку. Под ней появится надпись **Отключено**.
+
+Чтобы выбрать, какие сайты и приложения будут работать через VPN, откройте [инструкцию по маршрутизации](routing.android.md).
 
 ## Если VPN не заработал
 

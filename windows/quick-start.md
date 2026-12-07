@@ -2,6 +2,7 @@
 layout: default
 title: Настройка
 parent: Windows
+nav_order: 1
 permalink: /quick-start.windows.html
 ---
 
@@ -55,6 +56,8 @@ permalink: /quick-start.windows.html
 	![На главном экране синяя круглая кнопка и надпись «Подключено»](../assets/windows/quick-start/vpn-connected.png)
 
 Чтобы отключить VPN, снова нажмите круглую кнопку. Под ней появится надпись **Отключено**.
+
+Чтобы выбрать, какие сайты и приложения будут работать через VPN, откройте [инструкцию по маршрутизации](routing.md).
 
 ## Если VPN не заработал
 

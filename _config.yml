@@ -14,6 +14,9 @@ callouts:
   attention:
     title: Обратите внимание
     color: red
+  info:
+    title: Полезная информация
+    color: blue
 
 plugins:
   - jekyll-remote-theme

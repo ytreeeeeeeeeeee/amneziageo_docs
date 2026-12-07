@@ -7,6 +7,20 @@ url: https://ytreeeeeeeeeeee.github.io
 exclude:
   - README.md
 
+defaults:
+  - scope:
+      path: android/index.md
+    values:
+      nav_order: 1
+  - scope:
+      path: windows/index.md
+    values:
+      nav_order: 2
+  - scope:
+      path: linux/index.md
+    values:
+      nav_order: 3
+
 callouts:
   warning:
     title: Внимание

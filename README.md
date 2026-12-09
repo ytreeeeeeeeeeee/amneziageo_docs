@@ -5,3 +5,5 @@
 - [Настройка AmneziaGeo на Windows](windows/quick-start.md)
   - [Маршрутизация на Windows](windows/routing.md)
 - [GeoIP и GeoSite](geo.md)
+- [Подключение VPN через прокси](proxy.md)
+- [FAQ](faq.md)

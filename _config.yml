@@ -21,6 +21,12 @@ defaults:
     values:
       nav_order: 3
 
+# Just the Docs appends these links after the ordinary pages.
+nav_external_links:
+  - title: FAQ
+    url: /faq.html
+    hide_icon: true
+
 callouts:
   warning:
     title: Внимание

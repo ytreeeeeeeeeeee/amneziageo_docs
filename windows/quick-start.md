@@ -18,6 +18,9 @@ permalink: /quick-start.windows.html
    {: .warning }
    > Если при запуске установщика SmartScreen покажет окно **«Система Windows защитила ваш компьютер»**, нажмите **Подробнее**. Если скачали установщик со страницы релизов AmneziaGeo и кнопка **Выполнить в любом случае** доступна, нажмите её.
 
+   ![В окне SmartScreen выделена ссылка «Подробнее»](../assets/windows/quick-start/smartscreen-details.jpg){: width="534" height="500" loading="lazy" }
+   ![После нажатия «Подробнее» в окне SmartScreen появилась кнопка «Выполнить в любом случае»](../assets/windows/quick-start/smartscreen-run.png){: width="534" height="500" loading="lazy" }
+
 3. Следуйте подсказкам установщика. После установки найдите **AmneziaGeo** в меню **Пуск** и откройте приложение.
 
 В Windows 11 тип процессора можно посмотреть в разделе **Параметры → Система → О системе**, в строке **Тип системы**. [Справка Windows](https://support.microsoft.com/en-us/windows/experience/compatibility/32-bit-and-64-bit-windows-frequently-asked-questions)
